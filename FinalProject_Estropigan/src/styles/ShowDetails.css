@@ -1,0 +1,119 @@
+/* Fullscreen Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Popup Container */
+.popup {
+  background: #1e1e1e; /* dark gray background */
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 90%;
+  width: 700px;
+  color: #00ff5e; /* neon green text */
+  box-shadow: 0 12px 36px rgba(0, 255, 90, 0.3);
+  overflow-x: auto;
+  border: 2px solid #00ff5e;
+}
+
+/* Close Button */
+.close-btn {
+  float: right;
+  background-color: transparent;
+  color: #00ff5e;
+  border: 2px solid #00ff5e;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #00ff5e;
+  color: #1e1e1e;
+}
+
+/* Header Text */
+.popup-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 1rem 0;
+  color: #00ff5e;
+  text-shadow: 1px 1px 3px #00ff5e;
+}
+
+/* Total Cost Display */
+.popup-total {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #00ff5e;
+  margin-bottom: 1.5rem;
+}
+
+/* Table Styling */
+.popup-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 255, 90, 0.2);
+}
+
+.popup-table th,
+.popup-table td {
+  padding: 14px 18px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.popup-table th {
+  background-color: #000000;
+  color: #00ff5e;
+  font-weight: bold;
+  border-bottom: 2px solid #00ff5e;
+}
+
+.popup-table td {
+  color: #ffffff;
+}
+
+.popup-table tr:nth-child(even) {
+  background-color: #1e1e1e;
+}
+
+.popup-table tr:hover {
+  background-color: #003f2c;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .popup {
+    padding: 1rem;
+  }
+
+  .popup-title {
+    font-size: 1.5rem;
+  }
+
+  .popup-total {
+    font-size: 1.2rem;
+  }
+
+  .popup-table th,
+  .popup-table td {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
